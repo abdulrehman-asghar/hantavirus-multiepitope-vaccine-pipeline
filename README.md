@@ -1,4 +1,6 @@
 # In Silico Design of a Multi-Epitope Vaccine Against Pan-Old World Hantavirus
+[![DOI](https://zenodo.org/badge/github/1517167111.svg)](https://doi.org/10.5281/zenodo.25771639)
+
 
 An end-to-end immunoinformatics, structural modeling, molecular docking, normal mode analysis, immune simulation, and *in silico* cloning pipeline targeting Old World Hantaviruses (HTNV, PUUV, DOBV, SEOV) causing Hemorrhagic Fever with Renal Syndrome (HFRS).
 
