@@ -1,0 +1,6 @@
+peptide,binding.netmhciipan_el.percentile.HLA-DRB1*01:01,binding.netmhciipan_el.percentile.HLA-DRB1*03:01,binding.netmhciipan_el.percentile.HLA-DRB1*04:01,binding.netmhciipan_el.percentile.HLA-DRB1*07:01,binding.netmhciipan_el.percentile.HLA-DRB1*11:01,binding.netmhciipan_el.percentile.HLA-DRB1*15:01,overall median binding percentile,binding.median_percentile.HLA-DRB1*01:01,binding.median_percentile.HLA-DRB1*03:01,binding.median_percentile.HLA-DRB1*04:01,binding.median_percentile.HLA-DRB1*07:01,binding.median_percentile.HLA-DRB1*11:01,binding.median_percentile.HLA-DRB1*15:01,global median binding percentile
+KKVILTKTLVIGQCI,44,37,53,3.5,37,21,37,44,37,53,3.5,37,21,37
+RGQNTIHVVGKGGHS,53,15,48,53,1.5,35,41.5,53,15,48,53,1.5,35,41.5
+SLAVELCVPGLHGWA,72,87,79,96,77,95,83,72,87,79,96,77,95,83
+SLTECSAFLTSIKAC,84,99,98,96,97,95,96.5,84,99,98,96,97,95,96.5
+DCPGVGTGCTACGVY,96,100,100,99,100,100,100,96,100,100,99,100,100,100

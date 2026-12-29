@@ -1,0 +1,208 @@
+#1. Error: Missing unit cell information
+Error: Missing unit cell information
+No SCALE matrix is given in the PDB file.
+
+#2. Error: Missing symmetry information
+Error: Missing symmetry information
+Problem: No CRYST1 card is given in the PDB file.
+
+#10. Warning: Phenylalanine convention problem
+Warning: Phenylalanine convention problem
+The phenylalanine residues listed in the table below have their
+chi-2 not between -90.0 and 90.0.
+ 
+  11 PHE  (43  ) A
+
+#20. Warning: Unusual bond angles
+Warning: Unusual bond angles
+The bond angles listed in the table below were found to deviate
+more than 4 sigma from standard bond angles (both standard values
+and sigma have been taken from Engh and Huber [REF]).  In the table
+below for each strange angle the bond angle and the number of
+standard deviations it differs from the Engh and Huber values is
+given. Please note that only bond angles within protein residues
+are taken into account: disulphide bridges and peptide bonds are
+neglected.
+ 
+  11 PHE  (43  ) A CA   CB   CG   107.485  -6.3
+  18 ARG  (50  ) A C    CA   CB   101.124  -4.7
+  57 HIS  (89  ) A NE2  CD2  CG   110.649   4.1
+  59 HIS  (91  ) A CA   CB   CG   117.989   4.2
+  59 HIS  (91  ) A NE2  CD2  CG   110.626   4.1
+
+
+#25. Warning: Strange PRO puckering phases
+Warning: Strange PRO puckering phases
+The proline residues listed in the table below have a puckering phase
+that is not expected to occur in protein structures. Puckering
+parameters were calculated by the method of Cremer and Pople
+[REF]. Normal PRO rings approximately show a so-called envelope
+conformation with the C-gamma atom above the plane of the ring
+(phi=+72 degrees), or a half-chair conformation with C-gamma below
+and C-beta above the plane of the ring (phi=-90 degrees). If phi
+deviates strongly from these values, this is indicative of a very
+strange conformation for a PRO residue, and definitely requires a
+manual check of the data.
+
+ 
+  69 PRO  (101 ) A  101.6 envelop C-beta (108 degrees)
+ 
+
+#27. Warning: Backbone torsion angle evaluation shows unusual conformations
+Warning: Backbone torsion angle evaluation shows unusual conformations
+The residues listed in the table below have abnormal backbone torsion
+angles.
+
+Residues with ``forbidden'' phi-psi combinations are listed, as
+well as residues with unusual omega angles (deviating by more than
+3 sigma from the normal value). Please note that it is normal if
+about 5 percent of the residues is listed here as having unusual
+phi-psi combinations.
+ 
+   2 MET  (34  ) A Poor phi/psi
+  26 PRO  (58  ) A Poor PRO-phi
+  49 PRO  (81  ) A Poor PRO-phi
+ 
+
+#29. Warning: Omega angles too tightly restrained
+Warning: Omega angles too tightly restrained
+The omega angles for trans-peptide bonds in a structure are
+expected to give a gaussian distribution with the average around
++178 degrees and a standard deviation around 5.5 degrees. These
+expected values were obtained from very accurately determined
+structures.  Many protein structures are too tightly constrained.
+This seems to be the case with the current structure, as the
+observed standard deviation is below 4.0 degrees.
+ 
+ Standard deviation of omega values : 1.518
+
+#34. Warning: Abnormal packing environment for some residues
+Warning: Abnormal packing environment for some residues
+The residues listed in the table below have an unusual packing
+environment.
+
+The packing environment of the residues is compared with the
+average packing environment for all residues of the same type in
+good PDB files.  A low packing score can indicate one of several
+things: Poor packing, misthreading of the sequence through the
+density, crystal contacts, contacts with a co-factor, or the
+residue is part of the active site. It is not uncommon to see a few
+of these, but in any case this requires further inspection of the
+residue.
+ 
+  43 ARG  (75  ) A  -8.48
+  41 ARG  (73  ) A  -7.40
+  64 MET  (96  ) A  -7.05
+   2 MET  (34  ) A  -6.73
+  57 HIS  (89  ) A  -6.00
+  44 GLN  (76  ) A  -5.77
+  59 HIS  (91  ) A  -5.62
+  66 PRO  (98  ) A  -5.32
+  67 GLU  (99  ) A  -5.10
+
+#35. Warning: Abnormal packing environment for sequential residues
+Warning: Abnormal packing environment for sequential residues
+A stretch of at least three sequential residues with a questionable packing
+environment was found. This could indicate that these residues are part
+of a strange loop, but might also be an indication of misthreading.
+
+The table below lists the first and last residue in each stretch found,
+as well as the average residue score of the series.
+ 
+  43 ARG  (75  ) A ---   49 PRO  (81  ) A  -5.16
+  66 PRO  (98  ) A ---   68 GLY  (100 ) A  -4.90
+
+#36. Warning: Structural average packing environment a bit worrysome
+Warning: Structural average packing environment a bit worrysome
+The structural average quality control value is a bit low.
+
+The protein is probably threaded correctly, but either poorly
+refined, or it is just a protein with an unusual (but correct)
+structure. The average quality of 200 highly refined Xray
+structures was -0.5+/-0.4 [REF].
+ 
+ 
+Average for range    1 -  72 :  -1.751
+
+#39. Warning: Unusual backbone conformations
+Warning: Unusual backbone conformations
+For the residues listed in the table below, the backbone formed by
+itself and two neighboring residues on either side is in a
+conformation that is not seen very often in the database of solved
+protein structures.  The number given in the table is the number of
+similar backbone conformations in the database with the same amino
+acid in the center.
+
+For this check, backbone conformations are compared with database
+structures using C-alpha superpositions with some restraints on the
+backbone oxygen positions.
+
+A residue mentioned in the table can be part of a strange loop, or
+there might be something wrong with it or its directly surrounding
+residues. There are a few of these in every protein, but in any
+case it is worth looking at!
+ 
+   3 GLY  (35  ) A  0
+   4 ILE  (36  ) A  0
+   5 GLN  (37  ) A  0
+   6 LEU  (38  ) A  0
+   7 ALA  (39  ) A  0
+   8 ALA  (40  ) A  0
+   9 TYR  (41  ) A  0
+  10 PHE  (42  ) A  0
+  11 PHE  (43  ) A  0
+  12 SER  (44  ) A  0
+  13 ILE  (45  ) A  0
+  14 LEU  (46  ) A  0
+  15 GLN  (47  ) A  0
+  16 ASP  (48  ) A  0
+  17 MET  (49  ) A  0
+  18 ARG  (50  ) A  0
+  19 ASN  (51  ) A  0
+  20 THR  (52  ) A  0
+  21 ILE  (53  ) A  0
+  22 MET  (54  ) A  0
+  23 ALA  (55  ) A  0
+  24 SER  (56  ) A  0
+  25 GLY  (57  ) A  0
+  26 PRO  (58  ) A  0
+  27 GLY  (59  ) A  0
+And so on for a total of    68 lines
+
+#40. Error: Backbone conformation Z-score very low
+Error: Backbone conformation Z-score very low
+A comparison of the backbone conformation with database proteins
+shows that the backbone fold in this structure is very unusual.
+ 
+ Backbone conformation Z-score : -30.466
+
+#44. Warning: Buried unsatisfied hydrogen bond donors
+Warning: Buried unsatisfied hydrogen bond donors
+The buried hydrogen bond donors listed in the table below have a
+hydrogen atom that is not involved in a hydrogen bond in the
+optimized hydrogen bond network.
+
+Hydrogen bond donors that are buried inside the protein normally
+use all of their hydrogens to form hydrogen bonds within the
+protein. If there are any non hydrogen bonded buried hydrogen bond
+donors in the structure they will be listed here. In very good
+structures the number of listed atoms will tend to zero.
+ 
+   4 ILE  (36  ) A N
+  36 TYR  (68  ) A OH
+  38 LEU  (70  ) A N
+  41 ARG  (73  ) A N
+  42 GLY  (74  ) A N
+
+#45. Warning: Buried unsatisfied hydrogen bond acceptors
+Warning: Buried unsatisfied hydrogen bond acceptors
+The buried side-chain hydrogen bond acceptors listed in the table
+below are not involved in a hydrogen bond in the optimized hydrogen
+bond network.
+
+Side-chain hydrogen bond acceptors that are buried inside the
+protein normally form hydrogen bonds within the protein. If there
+are any not hydrogen bonded in the optimized hydrogen bond network
+they will be listed here.
+ 
+  44 GLN  (76  ) A OE1

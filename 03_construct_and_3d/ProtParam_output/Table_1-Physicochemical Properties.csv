@@ -1,0 +1,21 @@
+﻿Parameter,Value
+Number of amino acids,121
+Molecular weight (Da),"12,844.59"
+Theoretical pI,9.16
+Total negatively charged residues (Asp + Glu),9
+Total positively charged residues (Arg + Lys),11
+Atomic composition (C),554
+Atomic composition (H),882
+Atomic composition (N),166
+Atomic composition (O),170
+Atomic composition (S),8
+Total number of atoms,"1,780"
+Chemical formula,C₅₅₄H₈₈₂N₁₆O₁₇₀S₈
+Extinction coefficient (M⁻¹cm⁻¹),"5,960"
+Abs 0.1% (=1 g/l),0.464
+"Estimated half-life (mammalian reticulocytes, in vitro)",4.4 hours
+"Estimated half-life (yeast, in vivo)",>20 hours
+"Estimated half-life (E. coli, in vivo)",>10 hours
+Instability index,36.16 (Stable)
+Aliphatic index,65.45
+Grand average of hydropathicity (GRAVY),-0.409

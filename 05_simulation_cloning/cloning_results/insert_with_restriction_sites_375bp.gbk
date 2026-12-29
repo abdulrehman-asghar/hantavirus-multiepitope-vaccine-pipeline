@@ -1,0 +1,25 @@
+LOCUS       Hantavirus_Vacci         375 bp    DNA     linear   UNA 22-JUL-2026
+DEFINITION  .
+ACCESSION   .
+VERSION     .
+KEYWORDS    .
+SOURCE      natural DNA sequence
+  ORGANISM  unspecified
+REFERENCE   1  (bases 1 to 375)
+  AUTHORS   .
+  TITLE     Direct Submission
+  JOURNAL   Exported Jul 22, 2026 from SnapGene 8.2.2
+            https://www.snapgene.com
+FEATURES             Location/Qualifiers
+     source          1..375
+                     /mol_type="genomic DNA"
+                     /organism="unspecified"
+ORIGIN
+        1 catatggctc cgcagctgaa cgacgctatg caggctcaga tcgaagctgc tgctaaatct
+       61 tacctgcgtc gtacccagtc tatggctgct taccgtaccc agtctatggg tatccagctg
+      121 gctgcttact tcttctctat cctgcaggac atgcgtaaca ccatcatggc ttctggtccg
+      181 ggtccgggta tcatcctgaa agctctgtac atgctgtcta cccgtggtcg tcagaccggt
+      241 ccgggtccgg gtggtaaaga aatggttgac cacttccacc tgggtgacga catggacccg
+      301 gaaggtccgg gtccgggtcg tggtcagaac accatccacg ttgttggtaa aggtggtcac
+      361 tctggttctc tcgag
+//

@@ -1,0 +1,17 @@
+204.051	196.94	203.342	252.551	240.791	227.755	
+WARNING: Frame	59	Below Minimum Interaction Limit.
+WARNING: Frame	60	Below Minimum Interaction Limit.
+WARNING: Frame	61	Below Minimum Interaction Limit.
+WARNING: Frame	62	Below Minimum Interaction Limit.
+WARNING: Frame	63	Below Minimum Interaction Limit.
+WARNING: Frame	77	Below Minimum Interaction Limit.
+WARNING: Frame	78	Below Minimum Interaction Limit.
+WARNING: Frame	79	Below Minimum Interaction Limit.
+WARNING: Frame	80	Below Minimum Interaction Limit.
+WARNING: Frame	95	Below Minimum Interaction Limit.
+WARNING: Frame	100	Below Minimum Interaction Limit.
+Total frames: 53	P frames 1	Number: 0.0188679
+
+Avg Probability	5.28241
+# Overall quality factor: 98.1132
+# Chain Label A:    Residue range 37 to 100

@@ -1,0 +1,235 @@
+MPSA code : secondary score SOPMA
+Hantavirus_Vaccine_Construct
+ 121 4 HETC
+C   775   362     0   899 A
+H  1630   678     0  1501 P
+H  2346   986     0  1842 Q
+H  3169  1166     0  2253 L
+H  3965  1204     0  2631 N
+H  4870  1314     0  2699 D
+H  5385  1654     0  2867 A
+H  5671  1924     0  3094 M
+H  6432  2093     0  2964 Q
+H  6915  2185     0  3181 A
+H  7176  2364     0  3511 Q
+H  7968  2804     0  3368 I
+H  8560  2746     0  3539 E
+H  8809  2674     0  3934 A
+H  8742  2487     0  4566 A
+H  8877  2366     0  4848 A
+H  8790  2507     0  5160 K
+H  7602  2764     0  4594 S
+H  6633  3364     0  3832 Y
+H  5921  3319     0  3655 L
+H  5137  2771     0  3715 R
+H  4692  2175     0  3699 R
+H  4321  1892     0  3697 T
+H  4168  1856     0  3569 Q
+H  4145  2247     0  3123 S
+H  4206  2690     0  2417 M
+H  3813  2713     0  2253 A
+H  3469  2528     0  2183 A
+H  2847  2215     0  2234 Y
+H  2454  1771     0  2363 R
+H  2453  1455     0  2180 T
+H  2353  1283     0  2168 Q
+H  2336  1423     0  2018 S
+H  2254  1580     0  1950 M
+H  2059  1748     0  2064 G
+H  2311  1928     0  1778 I
+H  2440  1921     0  1727 Q
+H  2635  1822     0  1637 L
+H  2853  1580     0  1635 A
+H  2950  1528     0  1474 A
+H  2835  1643     0  1248 Y
+H  2796  1669     0  1282 F
+H  2994  1743     0  1310 F
+H  3161  1978     0  1547 S
+H  3464  2197     0  1672 I
+H  3842  2190     0  1874 L
+H  3982  1707     0  2445 Q
+H  3976  1578     0  2929 D
+H  3935  1543     0  3294 M
+H  3891  1962     0  3559 R
+H  4092  2770     0  3430 N
+E  3920  4062     0  2994 T
+E  3851  4991     0  2621 I
+E  3550  4842     0  3065 M
+E  3149  4148     0  4003 A
+C  2484  3209     0  5155 S
+C  1829  2066     0  6477 G
+C  1821  1715     0  6823 P
+C  1989  1769     0  6578 G
+C  2771  2081     0  5475 P
+C  3024  3124     0  4186 G
+E  3098  4191     0  3058 I
+E  3132  4585     0  2463 I
+E  3344  4299     0  2202 L
+E  3430  3542     0  2348 K
+E  3515  3309     0  2239 A
+E  3303  3536     0  1904 L
+E  3045  3633     0  1597 Y
+E  2943  3707     0  1546 M
+E  2766  3408     0  1882 L
+C  2430  2474     0  2653 S
+C  2179  2006     0  3115 T
+C  1766  1862     0  3534 R
+C  1532  1643     0  3776 G
+C  1424  1574     0  3740 R
+C  1296  1682     0  3687 Q
+C  1053  1743     0  3827 T
+C   728  1512     0  4304 G
+C   889  1435     0  4250 P
+C   919  1117     0  4370 G
+C  1268  1016     0  4050 P
+C  1430  1034     0  3816 G
+C  1825  1243     0  3336 G
+C  2177  1761     0  2769 K
+E  2381  2387     0  2295 E
+E  2548  2496     0  2012 M
+E  2530  2613     0  1887 V
+H  2506  2354     0  1990 D
+H  2412  2156     0  2039 H
+E  2270  2392     0  2003 F
+E  2067  2346     0  2296 H
+C  2200  2192     0  2496 L
+C  2021  1693     0  3162 G
+C  2024  1659     0  3368 D
+C  1867  2118     0  3308 D
+C  1714  2146     0  3536 M
+C  1327  1866     0  4186 D
+C  1604  1624     0  4183 P
+C  1501  1526     0  4445 E
+C  1099  1439     0  4895 G
+C  1170  1262     0  4980 P
+C  1126  1327     0  4955 G
+C  1480  1437     0  4594 P
+C  1589  1444     0  4472 G
+C  1651  1582     0  4396 R
+C  1706  1907     0  3874 G
+C  1753  2148     0  3365 Q
+C  1616  2397     0  2973 N
+E  1560  2927     0  2235 T
+E  1524  3540     0  1443 I
+E  1362  3556     0  1085 H
+E  1234  3294     0   967 V
+E  1037  2592     0  1129 V
+E   836  1780     0  1344 G
+C   671  1182     0  1398 K
+C   460   644     0  1466 G
+C   362   429     0  1257 G
+C   286   429     0   892 H
+C   224   338     0   651 S
+C   153   223     0   421 G
+C    89   148     0   194 S
+    0
+    0
+ 
+Parameters:
+Window width   :  17
+Threshold      :   8
+Division factor:   5
+Helix      : 1.0000
+Sheet      : 1.6100
+Turn       : 1.0000
+Coil       : 0.9400
+Number of protein in subdatabase :  511
+ 
+Secondary state rates:
+Alpha helix :     53   43.80%
+Beta sheet  :     22   18.18%
+Turn        :      0    0.00%
+Coil        :     46   38.02%
+ 
+Number of aligned proteins :    2
+ 
+          1cur      1skye     1def      2fsp      1ap8
+1buz      1bsn      1be1      1tfb      2vil      1bvh
+1bf8      1cfe      1tam      1cdb      1ax3      1bc4
+1baq      1b10      1krt      1ag4      1acz      1mut
+1mak      1ksr      1irsa     1hcd      1hfh      1ahk
+1yua      1yub      1jli      1cmyb     3r1ra     1mypa
+1if1b     1gnha     1ysth     1fssa     1agna     1asya
+2mev4     1plr      2bpa1     2bpa2     1rfba     1kigl
+1taha     3gsaa     2ucz      1fzab     1bcfa     1vkxb
+1tfpa     1dktb     1prtf     1fdi      1ble      1cdi
+1std      1pysa     1an7a     1sqc      1tnra     1tme1
+1avob     1thja     1cid      1fgja     1aoif     1asx
+2bbva     1rgs      1agrh     1ebpa     1dlhb     1occg
+1occh     1occe     1occk     1otp      1hkba     1qapa
+1sly      1bjob     7at1b     1btma     1ysc      1elya
+1ibca     1csga     1a02n     1fvpa     2eiaa     1bcpc
+1d66a     1ar1a     1hdea     1ofga     1zid      1lxta
+1bq3b     1ecra     1smea     1pex      1udii     3pbga
+1tkaa     1ahjb     1ahja     1xdtr     1jkw      1arzc
+1lrv      1fdzb     1lkta     1hcnb     1cby      1cawb
+6pfka     1imda     1hpca     1lxa      1nksa     1p04a
+1fcda     1ytfc     1pdnc     1itbb     1euu      1kzub
+1ckna     1ipsa     1ao6a     1xbra     1aua      2viua
+2viub     1an9a     1cg2a     1mspb     2thia     1b0m
+1poia     1poib     2pola     1dlc      1aura     1juk
+2dpg      1knya     1fuia     1hjra     1pyab     1ai7a
+2stv      1a17      1jaca     1sfcb     1sfcd     1bp1
+1afra     1hula     1jmca     1crxa     1xtcc     1chka
+2liv      2mtac     1ecea     1an8      2omf      1ak4c
+1ayya     1c25      1g31a     1bl0a     2dyna     1ahsa
+2masa     1gtqa     1bo4b     1ad6      1ar0a     2rslc
+1inp      1cbuc     1smpi     1prcc     1jsuc     1e2aa
+1opr      1cfya     1kit      1aora     1dhr      1mnmc
+1ft1a     1ft1b     1a26      1jxpa     1zxq      1au1a
+1noya     1fts      1tyfa     1smtb     1aa0      1aijs
+1ycsb     1bc5a     1tupa     1etpa     1oaka     1aw8e
+1xxab     1bdya     1xvaa     1nsgb     1lba      1vmoa
+1tul      1bg8a     1goh      1aym2     1aym3     1abrb
+1sfe      1rmd      1pea      1irk      1csbb     1tde
+1ax4a     1rlaa     1vhra     1deaa     1efva     1efvb
+1smna     1esc      1aa7a     6mhta     3minb     1aikc
+1aly      1aol      1reqb     1vin      1hava     2lbd
+1gotg     1csn      1gotb     1spua     1btn      1cfb
+1ecpa     1bbpa     1amx      2plc      1tafb     1cewi
+1bv1      2pgd      1sra      1vid      1dkza     1poc
+1gsa      1deka     1jpc      2pia      1nbab     1lki
+1bol      1pbwb     1svpa     1alo      1rmg      1gky
+2i1b      1aq0a     1oyc      1aj2      1apyb     1fwca
+1mkaa     1rvaa     2dora     1hrda     1ospo     1bea
+1a4ma     1aq6a     1ltsa     1fura     2vpfh     1cp2a
+1fua      1hsba     1iaka     1buoa     1stma     1mai
+1clc      1agqd     1ad2      7ahla     1edt      1yasa
+1flei     1jdw      1ak1      3daaa     2chsa     1pnkb
+1alva     1b2na     1svb      1b2nb     1regx     1kvu
+1chma     1vpsb     1sfp      1gifa     1sltb     1adoa
+1dun      1dupa     1byb      1yaia     1jfra     1onra
+1guxb     1vls      1pud      2abk      1qba      1tib
+1cl1a     1a34a     1bg2      1a73a     2spca     1vcaa
+1uxy      1ytba     1a68      1lcl      1pot      1mml
+1muga     1msk      1qnf      1npk      1mpga     1nbca
+1a9xb     1a28a     1bd8      1uae      1uroa     1tml
+2sak      1al3      1gdoa     2sici     1gd1o     1hxn
+1aoqa     1guqb     1atza     2tgi      1pgs      1ubi
+1lbu      1amp      1atla     1nar      1cyda     2naca
+2baa      1axn      1beha     1d2na     1tvxb     1xgsa
+1nlr      6gsva     1kpta     2bbkh     2bbkl     1thv
+3cla      1a2za     1axwa     1tada     1tfe      1xika
+1nkr      2cyp      1ido      1ftra     1fvka     1idaa
+1wab      1aohb     1vhh      1pdo      1agja     1pmi
+1mtyg     1mtyd     2msba     1ako      1knb      1vsd
+1gai      1anf      1cpcb     3chy      1bu7a     1yvei
+1phna     1cnv      1tx4a     1cem      1btkb     1wer
+1ads      1jer      2dri      1phc      16pk      1dpsb
+1dad      1a8e      1mrp      1arv      1nif      1zin
+2qwc      1ajsb     1mrj      1lam      2ilk      1ppn
+1bfg      1bfd      3pte      2ayh      4xis      1nox
+2a0b      1a8d      1moq      1hfc      1tca      3grs
+2cba      1kpf      1np4      1a2yb     1ah7      1byqa
+1rie      2arcb     1ezm      1brt      1a2pa     8abp
+1xnb      1xsoa     2rn2      3seb      2end      3vub
+2phy      1xyza     1eca      256ba     2ctc      1benb
+1rcf      2izhb     1rhs      5ptp      1fus      1bxa
+1c52      7rsa      1ycc      1jeta     2pth      1amm
+1arb      1ifc      1mroc     1mrob     1mroa     1a6g
+1bkra     2igd      3sil      1lkka     1cex      1ixh
+Please in your publication cite :
+ 
+"SOPMA : Significant improvement in protein secondary  structure prediction by c
+prediction from alignments and joint prediction."                               
+C. Geourjon & G. Deleage, 1995, CABIOS, 11, 681-684    
