@@ -35,7 +35,9 @@ hantavirus-multiepitope-vaccine-pipeline/
 * Screened epitopes showed broad global and regional coverage across endemic Old World regions using IEDB Population Coverage.
 * **Average combined coverage:** `53.48%` (SD: `10.64%`), average hit: `1.05`, PC90: `0.22`.
 
-![Population Coverage Summary](figures/02_population_coverage_summary.png)
+![Population Coverage Part 1](figures/02_population_coverage_summary_a.png)
+![Population Coverage Part 2](figures/02_population_coverage_summary_b.png)
+
 
 ### 2. Multi-Epitope Construct & 3D Structural Validation
 * **Length:** `121 aa` (`final_121aa_construct.fasta`)
