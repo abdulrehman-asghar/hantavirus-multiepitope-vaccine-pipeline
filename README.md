@@ -51,7 +51,7 @@ hantavirus-multiepitope-vaccine-pipeline/
 * **Interface Audit (PDBePISA):** Combined interface area `1,889.1 Å²`, `21` hydrogen bonds, `12` salt bridges.
 * **Dynamics (iMODS):** Eigenvalue `3.099942e-5`.
 
-![Docked Complex TLR4/MD-2](figures/04_docked_complex_tlr4_md2.jpg)
+![Docked Complex TLR4/MD-2](figures/04_docked_complex_tlr4_md2.png)
 ![iMODS Covariance Map](figures/05_imods_nma_summary.jpg)
 
 ### 4. Immune Simulation & *In Silico* Cloning
