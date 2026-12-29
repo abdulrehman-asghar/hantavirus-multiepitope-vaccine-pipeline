@@ -60,7 +60,7 @@ hantavirus-multiepitope-vaccine-pipeline/
 * **Cloning (SnapGene):** `375 bp` insert flanked by *NdeI* (`CATATG`) and *XhoI* (`CTCGAG`) cloned into `pET-28a(+)` yielding a **`5,659 bp`** recombinant plasmid.
 
 ![C-ImmSim Antibody Response](figures/06_cimmsim_antibody.jpg)
-![SnapGene Plasmid Map](figures/07_snapgene_plasmid_map.jpg)
+![SnapGene Plasmid Map](figures/07_snapgene_plasmid_map.png)
 ![Simulated Agarose Gel](figures/08_snapgene_agarose_gel.png)
 
 ---
